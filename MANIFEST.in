@@ -1,0 +1,4 @@
+include LICENSE README.md requirements.txt
+recursive-include assets *.npz *.png
+recursive-include splits *.txt
+recursive-include ogdiffsr *.cu

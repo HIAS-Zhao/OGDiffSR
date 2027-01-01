@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ogdiffsr"
+version = "1.0.0"
+description = "OGDiffSR: Observation-Guided One-Step Diffusion for Remote Sensing Image Super-Resolution"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Senwei Hu", email = "husenwei25@mails.ucas.ac.cn" },
+  { name = "Yaoqi Liu", email = "liuyaoqi@ict.ac.cn" },
+  { name = "Linyao Yang", email = "yanglinyao@ucas.ac.cn" },
+  { name = "Yibo Wang", email = "wangyibo25@mails.ucas.ac.cn" },
+  { name = "Yisheng Zhao", email = "zhaoyisheng@ucas.ac.cn" },
+  { name = "Yinhe Han", email = "yinhes@ict.ac.cn" },
+]
+
+[project.urls]
+Repository = "https://github.com/HIAS-Zhao/OGDiffSR"
+
+[tool.setuptools.packages.find]
+include = ["ogdiffsr*", "scripts*"]
+
+[tool.setuptools.package-data]
+"ogdiffsr.engine" = ["*.cu"]
